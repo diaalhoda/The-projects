@@ -1,0 +1,45 @@
+MINUTES — AUBE RANGE MARKETING LAUNCH
+
+Date: 10 December 2026  
+Subject: AUBE Range Marketing Launch  
+Participants:
+
+- Project Manager (Speaker 1)
+- Marek (Speaker 2)
+- Leo (Speaker 3)
+- Sofia (Speaker 4)
+
+DECISIONS
+
+- The final retail price for the bedside lamp is €79, replacing the initial proposal of €89.
+- The photo shoot will take place in 14 days instead of 11 days, due to the photographer's availability.
+- The proposed advertising budget is €12,000 instead of €15,000, subject to Finance Department approval.
+- No final decision was made about influencer compensation. This will be discussed after the advertising budget is approved.
+
+ACTIONS
+
+```text
++--------------------------------------------------------------+-----------------+---------------------+
+| What                                                         | Who             | By when             |
++--------------------------------------------------------------+-----------------+---------------------+
+| Confirm the photo shoot date with the photographer.          | Project Manager | As soon as possible |
++--------------------------------------------------------------+-----------------+---------------------+
+| Prepare the photo shoot brief.                               | Sofia           | Within 7 days       |
++--------------------------------------------------------------+-----------------+---------------------+
+| Produce the 3 matt brass prototypes.                         | Thomas          | Within 9 days       |
++--------------------------------------------------------------+-----------------+---------------------+
+| Prepare the revised advertising budget breakdown for €12,000.| Leo             | Within 4 days       |
++--------------------------------------------------------------+-----------------+---------------------+
+| Obtain approval for the €12,000 advertising budget from      | Marek           | Within 8 days       |
+| Finance.                                                     |                 |                     |
++--------------------------------------------------------------+-----------------+---------------------+
+| Send the influencer list with estimated costs.               | Leo             | Within 8 days       |
++--------------------------------------------------------------+-----------------+---------------------+
+```
+
+OPEN ISSUES
+
+- The €12,000 advertising budget is still awaiting Finance Department approval.
+- The influencer strategy has not been finalized. The team must decide whether to pay influencers or send them lamps after reviewing Leo's list and cost estimates.
+- The photo shoot date still needs final confirmation with the photographer.
+- The final photos must be delivered within three weeks at the latest to meet the launch schedule.

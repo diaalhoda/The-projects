@@ -1,0 +1,26 @@
+PROJECT ACTION PLAN
+===================
+
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Deadline                       | Owner                | Action                                                       |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within 3 days from today       | Sofia                | Prepare 3D renders of the lamps with a matt brass finish.    |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within 9 days from today       | Thomas               | Produce 3 matt brass prototypes.                             |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within 4 days from today       | You (Project Manager)| Confirm the exact number of globes required for the launch.  |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within the next few days       | You (Project Manager)| Confirm the order quantity with Helena: 1,500 for launch,    |
+|                                |                      | with 300 additional units delivered later if approved.       |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within the next few days       | You (Project Manager)| Arrange a call with Helena to discuss project status and     |
+|                                |                      | quantities.                                                  |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Deadline to be confirmed       | Sofia                | Update the AUBE packaging with Bazar Betelgeuse's new logo   |
+|                                |                      | and brand guidelines.                                        |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| As soon as possible            | You (Project Manager)| Confirm the packaging approval process and deadline with     |
+|                                |                      | Helena.                                                      |
++--------------------------------+----------------------+--------------------------------------------------------------+
+| Within 2 days                  | You (Project Manager)| Prepare and send the AUBE project status update to Marek.    |
++--------------------------------+----------------------+--------------------------------------------------------------+
