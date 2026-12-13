@@ -1,0 +1,161 @@
+# Exercise 06 – Budget: Corrected Household Joint-Account Analysis
+
+All figures below are calculated from the 77 transactions in `statements.csv`.
+
+The CSV contains 6 positive salary transfers and 71 negative expense transactions. Salary transfers are treated as income and excluded from all spending totals. All expenses are shown as positive EUR amounts in the tables below.
+
+---
+
+## 1. SPENDING BY CATEGORY
+
+| Category | 3 months ago | 2 months ago | Last month | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Housing | €2,145.40 | €2,152.10 | €2,138.60 | €6,436.10 |
+| Food | €756.95 | €847.60 | €760.60 | €2,365.15 |
+| Transport | €224.40 | €268.80 | €224.40 | €717.60 |
+| Subscriptions | €120.97 | €120.97 | €153.96 | €395.90 |
+| Insurance | €134.00 | €134.00 | €134.00 | €402.00 |
+| Leisure | €91.00 | €349.00 | €45.00 | €485.00 |
+| Other | €23.80 | €38.90 | €157.90 | €220.60 |
+| **Monthly Total** | **€3,496.52** | **€3,911.37** | **€3,614.46** | **€11,022.35** |
+
+### Verification of Category and Monthly Totals
+
+All 71 expense transactions were assigned to one of the seven categories. The category totals match the monthly totals and the grand total.
+
+**Housing – €6,436.10**
+
+- 3 months ago: €2,050.00 rent + €95.40 electricity = €2,145.40.
+- 2 months ago: €2,050.00 rent + €102.10 electricity = €2,152.10.
+- Last month: €2,050.00 rent + €88.60 electricity = €2,138.60.
+
+**Food – €2,365.15**
+
+- 3 months ago: €756.95, including supermarket, market and restaurant spending.
+- 2 months ago: €847.60, including supermarket and market spending. This includes two identical supermarket charges of €132.40 on day 14.
+- Last month: €760.60, including supermarket, market, restaurant and school canteen spending.
+
+**Transport – €717.60**
+
+- 3 months ago: €60.00 parking + €96.00 transport passes + €68.40 fuel = €224.40.
+- 2 months ago: €60.00 parking + €96.00 transport passes + €112.80 fuel = €268.80.
+- Last month: €60.00 parking + €96.00 transport passes + €68.40 fuel = €224.40.
+
+**Subscriptions – €395.90**
+
+- 3 months ago: €35.00 broadband + €50.00 telecom plan + €25.98 StreamGalaxy + €9.99 Babel Music = €120.97.
+- 2 months ago: €35.00 broadband + €50.00 telecom plan + €25.98 StreamGalaxy + €9.99 Babel Music = €120.97.
+- Last month: €35.00 broadband + €50.00 telecom plan + €28.98 StreamGalaxy + €29.99 Galactic Prime + €9.99 Babel Music = €153.96.
+
+**Insurance – €402.00**
+
+- Each month: €42.00 Vogon home insurance + €38.00 Towel home contents insurance + €54.00 Towel spacecar insurance = €134.00.
+- Three months: €134.00 × 3 = €402.00.
+
+**Leisure – €485.00**
+
+- 3 months ago: €46.00 cinema + €45.00 fitness club = €91.00.
+- 2 months ago: €240.00 holiday club + €45.00 fitness club + €64.00 water park = €349.00.
+- Last month: €45.00 fitness club = €45.00.
+
+**Other – €220.60**
+
+- 3 months ago: €23.80 pharmacy.
+- 2 months ago: €38.90 bookshop.
+- Last month: €87.60 school supplies + €54.90 moving boxes + €15.40 pharmacy = €157.90.
+
+**Total verification:**
+
+€6,436.10 + €2,365.15 + €717.60 + €395.90 + €402.00 + €485.00 + €220.60 = **€11,022.35**.
+
+The three monthly totals also add up to €11,022.35.
+
+---
+
+## 2. ANOMALIES
+
+| Date | Transaction | Amount (€) | Explanation | Recommended action |
+| --- | --- | ---: | --- | --- |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | Two charges of €132.40 | Two identical supermarket charges appear on the same day. The CSV alone cannot confirm whether these were separate purchases or a duplicate charge. | Check receipts and bank activity to confirm whether both purchases were made. |
+| Day 12 in all three periods | DD STREAMGALAXY | Two charges each month: €12.99 and €12.99 in the first two periods; €15.99 and €12.99 last month | StreamGalaxy is charged twice on the same day in each period. One charge increased from €12.99 to €15.99 last month. | Review account settings and billing history to check whether two subscriptions are intentional and why one charge increased. |
+| Days 7–8 in all three periods | DD VOGON INSURANCE HOME and DD TOWEL INSURANCE HOME CONTENTS | €42.00 and €38.00 monthly | Both home insurance and home contents insurance are charged every month. They may cover different risks, but some coverage could overlap. | Review both policy documents and confirm what each policy covers, especially before moving. |
+| Last month, day 14 | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | €29.99 | This subscription appears only in the latest statement period. | Confirm whether the subscription was intentionally started and whether it is needed. |
+
+---
+
+## 3. SAVINGS
+
+| Saving method | Calculation | Estimated annual saving (€) |
+| --- | --- | ---: |
+| Cancel one potential duplicate StreamGalaxy charge if it is not needed | €12.99 × 12 | €155.88 |
+| Cancel Galactic Prime if the household does not need it | €29.99 × 12 | €359.88 |
+| Reduce restaurant spending by 50% | €86.00 average monthly spending × 50% × 12 | €516.00 |
+| **Total potential annual savings** | | **€1,031.76** |
+
+### Assumptions and Cautions
+
+- StreamGalaxy savings are possible only if the household confirms that one of the two charges is unnecessary.
+- Galactic Prime savings depend on whether the household decides to cancel the subscription.
+- Restaurant spending over the three periods was €258.00 (€186.00 + €72.00), giving an average of €86.00 per month. Reducing this by 50% would save approximately €43.00 per month.
+- These are estimated savings, not guaranteed savings. Subscription charges should be checked before cancellation.
+- The savings above are separate from the possible reductions resulting from moving to Magrathea.
+
+---
+
+## 4. MONTHLY BUDGET AFTER MOVING TO MAGRATHEA
+
+### Assessment of Light City-Specific Expenses
+
+The following expenses are assumed to stop after moving. This should be confirmed with the household:
+
+- `DD LIGHT CITY RESIDENCE PARKING` (€60.00/month): Assumed to stop because it is linked to the Light City residence.
+- `CARD LIGHT CITY TRANSPORT PASS X2` (€96.00/month): Assumed to stop because these passes are for Light City transport.
+- `DD ZAPHOD FITNESS CLUB LIGHT CITY` (€45.00/month): Assumed to stop if the household does not continue this membership after moving.
+- `DD LIGHT CITY SCHOOL CANTEEN` (€110.00 in the latest period): Assumed to stop after leaving Light City. Any replacement school meal or food costs should be considered separately.
+- `DD LIGHT POWER ELECTRICITY` (€95.40, €102.10 and €88.60): Not added separately because the new Magrathea rent of €1,650.00 includes charges. If electricity is not included in the new rental agreement, the budget must be updated.
+
+### Estimated Monthly Budget on Magrathea
+
+| Category | Estimated monthly amount (€) | Known amount or estimate | Explanation |
+| --- | ---: | --- | --- |
+| Rent (including charges) | €1,650.00 | Known amount | New monthly rent on Magrathea, including charges. |
+| Hyperion Supermarket groceries | €628.98 | Estimate | Three-month supermarket spending of €1,886.95 ÷ 3. |
+| Local market food shopping | €36.73 | Estimate | Three-month market spending of €110.20 ÷ 3. |
+| Restaurants | €86.00 | Estimate | Three-month restaurant spending of €258.00 ÷ 3. |
+| Fuel | €83.20 | Estimate | Three-month fuel spending of €249.60 ÷ 3. |
+| Subscriptions (telecom, StreamGalaxy and Babel Music) | €107.98 | Estimate | €35.00 broadband + €50.00 telecom plan + €12.99 StreamGalaxy + €9.99 Babel Music. Unconfirmed additional charges are excluded. |
+| Insurance | €134.00 | Estimate | Existing monthly insurance payments: €42.00 + €38.00 + €54.00. These may change after relocation. |
+| Other (pharmacy, school supplies and bookshop) | €55.23 | Estimate | Three-month Other spending of €220.60 minus the one-time €54.90 moving-box purchase = €165.70 ÷ 3. |
+| **Total estimated monthly budget** | **€2,782.12** | **€1,650.00 known + €1,132.12 estimated** | Sum of all monthly amounts. |
+
+### Total Calculation Check
+
+**Known amount:**
+
+- Rent including charges: €1,650.00.
+
+**Estimated monthly amounts:**
+
+€628.98 + €36.73 + €86.00 + €83.20 + €107.98 + €134.00 + €55.23 = **€1,132.12**.
+
+**Total estimated monthly budget:**
+
+€1,650.00 + €1,132.12 = **€2,782.12**.
+
+The Other category excludes the one-time moving-box purchase of €54.90. The school canteen charge is also excluded from the new budget; replacement school meal costs may need to be added if they continue after relocation.
+
+All amounts other than rent are estimates based on the previous three statement periods. Actual spending in Magrathea may differ.
+
+---
+
+## 5. FINAL VERIFICATION
+
+- **All expense transactions classified:** All 71 negative transactions were assigned to one of the seven categories, with no omissions or double-counting.
+- **Income excluded:** The 6 positive salary transfers were excluded from spending. They total €6,000.00 per period and €18,000.00 over the three periods.
+- **Category totals verified:** The seven category totals add up to €11,022.35.
+- **Monthly totals verified:** €3,496.52 + €3,911.37 + €3,614.46 = €11,022.35.
+- **Anomalies treated cautiously:** The CSV does not prove that identical charges are duplicates or that insurance policies overlap. These require checking against receipts, account details and policy documents.
+- **Savings are estimates:** Subscription cancellations depend on household decisions, while restaurant savings depend on changes in spending habits.
+- **Relocation budget is an estimate:** The new rent of €1,650.00 including charges is the only confirmed amount. All other amounts are based on historical spending and assumptions about which Light City expenses will stop.
+
+The analysis is based on three relative statement periods only (`3 months ago`, `2 months ago` and `last month`). The CSV does not provide calendar dates or supporting receipts, so transaction descriptions and possible anomalies should be confirmed with the original account records.

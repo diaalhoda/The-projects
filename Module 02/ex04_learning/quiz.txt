@@ -1,0 +1,25 @@
+# FRACTIONS QUIZ
+
+## QUESTIONS
+
+1. A pizza is cut into 4 equal slices. You eat 1 slice. What fraction of the pizza did you eat?
+
+2. In the fraction 3/5, what does the bottom number (5) tell you?
+
+3. Which fraction is bigger: 1/2 or 1/4?
+
+4. What is 1/2 of 10 apples?
+
+5. What is 1/4 + 2/4?
+
+## ANSWERS AND CHECKING
+
+1. **Answer: 1/4** — You ate 1 slice out of 4 equal slices in total, which is written as 1/4. — ✅ Correct
+
+2. **Answer: 5** — The denominator (bottom number) tells us how many equal parts make up one whole. — ✅ Correct
+
+3. **Answer: 1/2** — One half is bigger than one fourth because dividing something into 2 equal parts gives bigger pieces than dividing it into 4 equal parts. — ✅ Correct
+
+4. **Answer: 5 apples** — Dividing 10 apples into 2 equal groups gives 5 apples in each group. — ✅ Correct
+
+5. **Answer: 3/4** — Since the denominators are the same, add the numerators (1 + 2 = 3) and keep the denominator 4. — ✅ Correct

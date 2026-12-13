@@ -1,0 +1,29 @@
+# FRACTIONS
+
+## WHAT IS A FRACTION?
+
+A fraction is a way to show a part of a whole thing. When you divide something into equal-sized pieces, a fraction tells you about some of those pieces.
+
+A fraction is written with two numbers separated by a line:
+
+- The **numerator** is the top number. It tells you how many equal parts we are talking about.
+- The **denominator** is the bottom number. It tells you how many equal parts the whole is divided into.
+
+## AN EVERYDAY EXAMPLE
+
+Imagine a pizza cut into 8 equal slices.
+
+Because the whole pizza has 8 equal slices, the denominator is 8.
+
+If you eat 3 slices, the numerator is 3.
+
+So, you ate **3/8 (three-eighths)** of the pizza!
+
+The 5 slices left are **5/8 (five-eighths)** of the pizza.
+
+## REMEMBER
+
+- **Equal parts only:** All the pieces must be the same size.
+- **Top = Parts counted:** The numerator tells us how many parts we are talking about.
+- **Bottom = Total parts:** The denominator tells us how many equal parts make up the whole.
+- **Make a whole:** When the numerator and denominator are the same (like 4/4 or 8/8), you have one whole!

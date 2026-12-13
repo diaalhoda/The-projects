@@ -1,0 +1,40 @@
+CLEANING DONE
+
+- Original records: 68
+- Duplicates removed: 7 records.
+- Removed duplicate IDs: 1039, 1065, 1063, 1066, 1008, 1064, 1040.
+- Final number of records: 61.
+- Dates standardized to YYYY-MM-DD format.
+- Revenue values converted to numbers, removing currency symbols and spaces and standardizing decimal separators.
+- Empty revenue values replaced with 0.00.
+- Status values standardized to "active" or "inactive".
+- Planet names standardized, including spelling, capitalization, accents, and alternative forms.
+- Similar client names were not considered duplicates unless the other record details confirmed that they were genuine duplicates. House Stellar and Han Wavel records were kept separate.
+
+ACTIVE CLIENTS TO FOLLOW UP
+
+These active clients have not placed an order since the beginning of last year (7418).
+
+| ID | Client | Planet |
+|---|---|---|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+
+1. Protect the top five clients.
+   The five highest-revenue clients generated a combined €382,945.12, representing approximately 36.1% of total revenue. Marek should maintain regular contact with these clients and prioritize their satisfaction to reduce the risk of losing significant revenue.
+
+2. Focus on Santraginus V and Vogsphere.
+   These two planets generated a combined €490,826.57, approximately 46.3% of total revenue. Marek should prioritize customer retention and explore opportunities to expand sales in these high-performing markets.
+
+3. Launch a reactivation campaign.
+   There are 10 active clients with no orders since the beginning of 7418. Marek should contact them to understand why their orders stopped, identify their current needs, and offer suitable incentives to encourage them to return.
